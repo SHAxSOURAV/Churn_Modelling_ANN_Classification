@@ -1,0 +1,23 @@
+{
+  "model_format": "keras",
+  "trained_at": "2026-12-18T16:47:58.663088+00:00",
+  "dataset_rows": 10000,
+  "train_rows": 8000,
+  "test_rows": 2000,
+  "epochs_run": 17,
+  "accuracy": 0.863,
+  "precision": 0.783,
+  "recall": 0.4521,
+  "f1_score": 0.5732,
+  "roc_auc": 0.867,
+  "confusion_matrix": [
+    [
+      1542,
+      51
+    ],
+    [
+      223,
+      184
+    ]
+  ]
+}
